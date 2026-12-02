@@ -86,4 +86,3 @@ async fn not_found() -> (StatusCode, Html<&'static str>) {
         Html("<h1>404</h1><p>Not in the listing</p>\n<a href=''>Go back to home page..</a>"),
     )
 }
-
